@@ -1,2 +1,3 @@
 # CSE
-# I Am i CSE Student
+# I am a CSE Student from SY C division.
+# My Name is Samiksha Kumbhar
